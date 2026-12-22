@@ -8,8 +8,18 @@ from fastmcp import FastMCP
 
 CATEGORIES_PATH = Path(__file__).parent / "categories.json"
 
-# The deployed app folder is read-only, so default to the temp folder.
-DB_PATH = os.environ.get("DB_PATH") or os.path.join(tempfile.gettempdir(), "expenses.db")
+def default_db_path():
+    """Use expenses.db beside this file; fall back to temp if it is read-only."""
+    local = os.path.join(os.path.dirname(os.path.abspath(__file__)), "expenses.db")
+    try:
+        with closing(sqlite3.connect(local)) as conn:
+            conn.execute("PRAGMA user_version = 1")  # test write
+        return local
+    except sqlite3.OperationalError:
+        return os.path.join(tempfile.gettempdir(), "expenses.db")
+
+
+DB_PATH = os.environ.get("DB_PATH") or default_db_path()
 IST = timezone(timedelta(hours=5, minutes=30))
 
 mcp = FastMCP("Expense Tracker Server")
