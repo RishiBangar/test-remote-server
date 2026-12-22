@@ -1,0 +1,174 @@
+{
+    "food": [
+        "groceries",
+        "dining_out",
+        "coffee_tea",
+        "snacks",
+        "food_delivery",
+        "fruits_vegetables",
+        "dairy_bakery",
+        "beverages"
+    ],
+    "transport": [
+        "fuel",
+        "public_transport",
+        "cab",
+        "auto_rickshaw",
+        "parking",
+        "tolls",
+        "vehicle_maintenance"
+    ],
+    "housing": [
+        "rent",
+        "maintenance_charges",
+        "repairs",
+        "furniture",
+        "home_loan_emi",
+        "property_tax",
+        "deposit"
+    ],
+    "utilities": [
+        "electricity",
+        "water",
+        "gas",
+        "internet",
+        "mobile_recharge",
+        "dth",
+        "waste_management"
+    ],
+    "health": [
+        "pharmacy",
+        "doctor_visit",
+        "lab_tests",
+        "insurance",
+        "fitness",
+        "dental"
+    ],
+    "education": [
+        "tuition",
+        "books",
+        "courses",
+        "exam_fees",
+        "stationery",
+        "certifications"
+    ],
+    "family_kids": [
+        "school_fees",
+        "toys",
+        "childcare",
+        "baby_supplies",
+        "allowance",
+        "elder_care"
+    ],
+    "entertainment": [
+        "movies",
+        "games",
+        "events",
+        "outings",
+        "hobbies"
+    ],
+    "shopping": [
+        "clothing",
+        "footwear",
+        "electronics",
+        "accessories",
+        "appliances",
+        "home_decor",
+        "online_shopping"
+    ],
+    "subscriptions": [
+        "streaming",
+        "music",
+        "software",
+        "cloud_storage",
+        "news",
+        "memberships"
+    ],
+    "personal_care": [
+        "salon",
+        "skincare",
+        "cosmetics",
+        "hygiene",
+        "spa"
+    ],
+    "gifts_donations": [
+        "gifts",
+        "charity",
+        "festivals",
+        "weddings",
+        "religious_offerings"
+    ],
+    "finance_fees": [
+        "bank_charges",
+        "late_fees",
+        "loan_interest",
+        "credit_card_fees",
+        "brokerage",
+        "taxes"
+    ],
+    "business": [
+        "office_supplies",
+        "travel",
+        "client_meetings",
+        "software",
+        "hosting",
+        "marketing",
+        "professional_services"
+    ],
+    "travel": [
+        "flights",
+        "trains",
+        "buses",
+        "hotels",
+        "visa",
+        "travel_insurance",
+        "sightseeing"
+    ],
+    "home": [
+        "cleaning_supplies",
+        "kitchenware",
+        "domestic_help",
+        "pest_control",
+        "laundry",
+        "gardening"
+    ],
+    "pet": [
+        "pet_food",
+        "veterinary",
+        "grooming",
+        "pet_supplies",
+        "boarding"
+    ],
+    "investments": [
+        "ipo",
+        "stocks",
+        "mutual_funds",
+        "fixed_deposit",
+        "gold"
+    ],
+    "transfers": [
+        "friend",
+        "family",
+        "self_transfer",
+        "loan_repayment"
+    ],
+    "drinking": [
+        "beer",
+        "wine",
+        "spirits",
+        "bar_pub",
+        "party_drinks"
+    ],
+    "smoking": [
+        "cigarettes",
+        "rolling_supplies",
+        "vapes",
+        "lighters"
+    ],
+    "misc": [
+        "uncategorized",
+        "cash_withdrawal",
+        "emergency",
+        "other"
+    ]
+}
