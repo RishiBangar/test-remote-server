@@ -2,12 +2,14 @@ from contextlib import closing
 from datetime import datetime, timedelta, timezone
 import os
 import sqlite3
+import tempfile
 from pathlib import Path
 from fastmcp import FastMCP
 
 CATEGORIES_PATH = Path(__file__).parent / "categories.json"
 
-DB_PATH = os.environ.get("DB_PATH") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "expenses.db")
+# The deployed app folder is read-only, so default to the temp folder.
+DB_PATH = os.environ.get("DB_PATH") or os.path.join(tempfile.gettempdir(), "expenses.db")
 IST = timezone(timedelta(hours=5, minutes=30))
 
 mcp = FastMCP("Expense Tracker Server")
@@ -107,5 +109,5 @@ def categories():
 
 init_db()
 
-if __name__== "main":
+if __name__ == "__main__":
     mcp.run (transport="http", host="0.0.0.0", port=8000)
